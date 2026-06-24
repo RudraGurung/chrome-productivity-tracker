@@ -172,3 +172,5 @@ Turn on Developer Mode from the top-right corner.
 # Output
 
 The extension successfully tracks time spent on websites and displays usage statistics through a popup interface. Users can monitor browsing habits, identify productivity patterns, and gain insights into their online activities. The project serves as a strong foundation for future full-stack MERN development and advanced productivity analytics.
+
+<img width="1918" height="1037" alt="Image" src="https://github.com/user-attachments/assets/1ada5bfa-333a-40e4-8eb6-17d38c3d3981" />
